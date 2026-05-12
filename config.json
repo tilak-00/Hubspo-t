@@ -1,0 +1,13 @@
+{
+  "project_name": "hubspot-deals-etl",
+  "service_name": "hubspot_deals",
+  "template_path": "./template", 
+  "destination_dir": "./hubspot-deals-etl",
+  "ports": {
+    "dev": 4117,
+    "stage": 5117,
+    "prod": 3117
+  },
+  "force_overwrite": true,
+  "verbose": true
+}
